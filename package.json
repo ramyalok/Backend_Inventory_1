@@ -4,9 +4,9 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js",
-    "dev":"nodemon server.js"
+    "dev": "nodemon server.js"
   },
   "keywords": [],
   "author": "",
@@ -16,5 +16,13 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ramyalok/Backend_Inventory_1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ramyalok/Backend_Inventory_1/issues"
+  },
+  "homepage": "https://github.com/ramyalok/Backend_Inventory_1#readme"
 }
